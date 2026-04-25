@@ -1,0 +1,15 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&display=swap");
+
+:root {
+  background-color: #000000;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+}
+
+.font-fancy {
+  font-family: "Playfair Display", "Times New Roman", serif;
+}
